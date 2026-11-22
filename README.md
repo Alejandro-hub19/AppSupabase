@@ -1,4 +1,5 @@
 # Alumnos Supabase (Android + Volley)
+n<p align="center"><img src="docs/captura_app.png" width="300" alt="App en ejecución (datos de alumnos difuminados por privacidad)"></p>
 
 
 App nativa Android (Java) que consume la API REST de Supabase (tabla `alumnos`) con **Volley**,
