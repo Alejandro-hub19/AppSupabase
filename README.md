@@ -1,5 +1,5 @@
 # Alumnos Supabase (Android + Volley)
-n<p align="center"><img src="docs/captura_app.png" width="300" alt="App en ejecución (datos de alumnos difuminados por privacidad)"></p>
+<p align="center"><img src="docs/captura_app.png" width="300" alt="App en ejecución (datos de alumnos difuminados por privacidad)"></p>
 
 
 App nativa Android (Java) que consume la API REST de Supabase (tabla `alumnos`) con **Volley**,
@@ -17,3 +17,4 @@ procesa el JSON con `JSONArray`/`JSONObject` y lo muestra en un `TextView`.
 - `app/src/main/AndroidManifest.xml`: permiso `INTERNET`.
 
 ## Captura
+La captura al inicio tiene los datos de los alumnos difuminados por privacidad; la captura completa se entrega solo en el PDF.
