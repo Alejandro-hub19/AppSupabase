@@ -75,7 +75,6 @@ public class MainActivity extends AppCompatActivity {
             for (int i = 0; i < arreglo.length(); i++) {
                 JSONObject alumno = arreglo.getJSONObject(i);
                 sb.append("Nombre: ")
-                  .append(alumno.optString("apellidos")).append(" ")
                   .append(alumno.optString("nombres")).append("\n")
                   .append("Paralelo: ").append(alumno.optString("paralelo")).append("\n")
                   .append("Correo: ").append(alumno.optString("correo")).append("\n")
