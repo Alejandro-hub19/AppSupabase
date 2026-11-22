@@ -1,9 +1,13 @@
 package ec.edu.uteq.alumnos;
 
 import android.os.Bundle;
+import android.view.View;
 import android.widget.TextView;
 
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowInsetsCompat;
 
 import com.android.volley.AuthFailureError;
 import com.android.volley.NoConnectionError;
@@ -31,6 +35,14 @@ public class MainActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
+        // Evita que el contenido quede debajo de la barra de estado y de navegación
+        final View root = findViewById(R.id.root);
+        final int pad = root.getPaddingLeft();
+        ViewCompat.setOnApplyWindowInsetsListener(root, (v, insets) -> {
+            Insets bars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+            v.setPadding(pad + bars.left, pad + bars.top, pad + bars.right, pad + bars.bottom);
+            return insets;
+        });
         tvAlumnos = findViewById(R.id.tvAlumnos);
         queue = Volley.newRequestQueue(this);
         findViewById(R.id.btnActualizar).setOnClickListener(v -> cargarAlumnos());
