@@ -1,0 +1,40 @@
+plugins {
+    id 'com.android.application'
+}
+
+def localProps = new Properties()
+def localFile = rootProject.file("local.properties")
+if (localFile.exists()) {
+    localFile.withInputStream { localProps.load(it) }
+}
+
+android {
+    namespace 'ec.edu.uteq.alumnos'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "ec.edu.uteq.alumnos"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+
+        // Credenciales leídas de local.properties (que está en .gitignore)
+        buildConfigField "String", "SUPABASE_URL", "\"${localProps.getProperty('SUPABASE_URL', '')}\""
+        buildConfigField "String", "SUPABASE_KEY", "\"${localProps.getProperty('SUPABASE_KEY', '')}\""
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'com.android.volley:volley:1.2.1'
+}
