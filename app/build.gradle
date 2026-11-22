@@ -10,12 +10,12 @@ if (localFile.exists()) {
 
 android {
     namespace 'ec.edu.uteq.alumnos'
-    compileSdk 34
+    compileSdk 37
 
     defaultConfig {
         applicationId "ec.edu.uteq.alumnos"
         minSdk 24
-        targetSdk 34
+        targetSdk 37
         versionCode 1
         versionName "1.0"
 
