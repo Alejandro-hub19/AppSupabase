@@ -1,0 +1,45 @@
+<resources>
+
+    <style name="Base.Theme.UteqNoticias" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/verde_uteq</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/verde_suave</item>
+        <item name="colorSecondaryContainer">@color/verde_suave</item>
+        <item name="android:windowBackground">@color/fondo</item>
+        <item name="android:textColorPrimary">@color/texto</item>
+        <item name="colorSurface">@color/fondo</item>
+        <item name="colorSurfaceContainer">@color/superficie</item>
+    </style>
+
+    <style name="Theme.UteqNoticias" parent="Base.Theme.UteqNoticias" />
+
+    <style name="Uteq.Titulo" parent="">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/texto</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Uteq.Categoria" parent="">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/verde_categoria</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Uteq.Dato" parent="">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/texto_secundario</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:drawablePadding">12dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:minHeight">40dp</item>
+    </style>
+
+    <style name="Uteq.Enlace" parent="">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/morado_enlace</item>
+        <item name="android:drawablePadding">12dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+    </style>
+</resources>

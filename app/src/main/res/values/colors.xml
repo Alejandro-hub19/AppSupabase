@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- Paleta institucional UTEQ -->
+    <color name="verde_uteq">#2E7D32</color>
+    <color name="verde_categoria">#4CAF50</color>
+    <color name="verde_suave">#E8F5E9</color>
+    <color name="amarillo_uteq">#F2B705</color>
+    <color name="morado_enlace">#5B3DB5</color>
+    <color name="morado_icono">#5C6BC0</color>
+    <color name="rojo_youtube">#FF0000</color>
+    <color name="azul_pdf">#1A3FD6</color>
+    <color name="fondo">#FFFBFE</color>
+    <color name="superficie">#FFFFFF</color>
+    <color name="texto">#1C1B1F</color>
+    <color name="texto_secundario">#5F5F66</color>
+    <color name="divisor">#E0E0E0</color>
+</resources>

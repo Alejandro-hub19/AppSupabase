@@ -1,3 +1,19 @@
 <resources>
-    <string name="app_name">Alumnos Supabase</string>
+    <string name="app_name">UTEQ Noticias</string>
+    <string name="nav_noticias">Noticias</string>
+    <string name="nav_revistas">Revistas</string>
+    <string name="nav_videos">Videos</string>
+    <string name="logo_uteq">Logo de la UTEQ</string>
+    <string name="logo_noticias_uteq">UTEQ</string>
+    <string name="logo_noticias">Noticias</string>
+    <string name="pie">UTEQ %1$d</string>
+    <string name="publicada_el">Publicada el: %1$s</string>
+    <string name="publicado_el">Publicado el: %1$s</string>
+    <string name="anio_mes">Año: %1$d Mes %2$d</string>
+    <string name="sin_fecha">sin fecha</string>
+    <string name="lista_vacia">No hay registros para mostrar.</string>
+    <string name="error_carga">No se pudo cargar la información.\n%1$s</string>
+    <string name="reintentar">Reintentar</string>
+    <string name="sin_navegador">No hay una aplicación para abrir el enlace</string>
+    <string name="desc_portada">Portada de %1$s</string>
 </resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="margen">16dp</dimen>
+    <dimen name="margen_chico">8dp</dimen>
+    <dimen name="alto_imagen">190dp</dimen>
+    <dimen name="ancho_portada">140dp</dimen>
+    <dimen name="alto_portada">190dp</dimen>
+    <dimen name="alto_logo">72dp</dimen>
+    <dimen name="ancho_logo">210dp</dimen>
+    <!-- Ancho máximo del contenido en tablets / horizontal -->
+    <dimen name="ancho_contenido">640dp</dimen>
+</resources>

@@ -1,0 +1,12 @@
+# Add project specific R8 rules here.
+# AGP will combine all keep rule files in src/main/keepRules to pass to R8
+#
+# For more details, see
+#   https://d.android.com/r/tools/r8/keep-rules
+
+# Modelos @Serializable usados por el SDK de Supabase (kotlinx.serialization)
+-keep,includedescriptorclasses class com.actividad01s7appmovil.modelo.**$$serializer { *; }
+-keepclassmembers class com.actividad01s7appmovil.modelo.** {
+    *** Companion;
+    kotlinx.serialization.KSerializer serializer(...);
+}

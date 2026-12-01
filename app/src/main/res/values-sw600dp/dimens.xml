@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="margen">24dp</dimen>
+    <dimen name="alto_imagen">280dp</dimen>
+    <dimen name="ancho_portada">180dp</dimen>
+    <dimen name="alto_portada">245dp</dimen>
+    <dimen name="alto_logo">88dp</dimen>
+    <dimen name="ancho_logo">300dp</dimen>
+</resources>
